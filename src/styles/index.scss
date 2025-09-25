@@ -1,0 +1,9 @@
+@use './normalize';
+@use './global-class.scss';
+@use './element-custom.scss';
+@use './mixin.scss';
+
+body {
+	font-size: 20px;
+	text-rendering: optimizelegibility;
+}
